@@ -1,10 +1,15 @@
 {
   "manifest_version": 3,
   "name": "Autonomous Keep Awake",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Keeps an Applitools Autonomous Interactive Browser session alive through a limited period of inactivity",
-  "permissions": ["storage", "alarms"],
-  "host_permissions": ["https://applitools.com/docs/config/extension/*"],
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://applitools.com/docs/config/extension/*"
+  ],
   "background": {
     "service_worker": "background.js"
   },
@@ -24,14 +29,23 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://*.applitools.com/*"],
-      "js": ["page-hook.js"],
+      "matches": [
+        "*://*.applitools.com/*"
+      ],
+      "js": [
+        "page-hook.js"
+      ],
       "run_at": "document_start",
       "world": "MAIN"
     },
     {
-      "matches": ["*://*.applitools.com/*"],
-      "js": ["debug-log.js", "content.js"],
+      "matches": [
+        "*://*.applitools.com/*"
+      ],
+      "js": [
+        "debug-log.js",
+        "content.js"
+      ],
       "run_at": "document_start"
     }
   ]
