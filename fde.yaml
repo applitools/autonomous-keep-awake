@@ -2,6 +2,7 @@
 name: autonomous-keep-awake
 description: Keeps an Applitools Autonomous Interactive Browser session alive through an extended period of inactivity
 type: chrome-extension
+product: autonomous
 jira: FDE-51
 owner: Cameron Hardy
 backup_owner: Chris Allulis
