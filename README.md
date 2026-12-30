@@ -97,9 +97,12 @@ The log records what the extension sees in Autonomous tabs (sessions, prompts, c
 
 ## Install
 
-1. Open `chrome://extensions` and turn on Developer mode.
-2. Click "Load unpacked" and select the `src` folder in this repo.
-3. Refresh any open Autonomous tabs.
+1. Download the zip from the [latest release](https://github.com/applitools/autonomous-keep-awake/releases/latest) and unzip it into a folder you'll keep. Chrome loads the extension from that folder.
+2. Open `chrome://extensions` and turn on Developer mode.
+3. Click "Load unpacked" and select the unzipped folder.
+4. Refresh any open Autonomous tabs.
+
+To run it from the source instead, select the `src` folder of this repo in step 3.
 
 ## Development
 
@@ -112,4 +115,4 @@ The extension is everything in `src/`, with no build step. The rest of the repo 
 
 ## Releases
 
-Request a release on the FDE Hub. That opens a "Release vX.Y.Z" pull request with the version raised. Once an FDE reviewer approves it, it's tested, tagged and published by itself, with the extension zip attached. Download the zip from the [releases page](https://github.com/applitools/autonomous-keep-awake/releases) to load it unpacked or upload it to the Chrome Web Store.
+Request a release on the FDE Hub. That opens a "Release vX.Y.Z" pull request with the version raised. The release checks run on it first. Once they pass and an FDE reviewer approves it, it's published by itself, with the extension zip attached. Download the zip from the [releases page](https://github.com/applitools/autonomous-keep-awake/releases) to load it unpacked or upload it to the Chrome Web Store.
